@@ -6,6 +6,4 @@ playwright-report/
 test-results/
 *.sql
 .env.example
-.env
-.env.local
-.env.production
+config.bat
